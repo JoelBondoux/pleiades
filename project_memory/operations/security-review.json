@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "findings": [
+    {
+      "id": "security-permissions-journal-boundary",
+      "area": "permissions",
+      "title": "Future journal persistence needs a consent boundary",
+      "detail": "The current form is local-only. Adding storage without explicit collection, retention, and deletion behaviour would change the security and privacy model.",
+      "severity": "medium",
+      "exploitability": "low",
+      "confidence": "high",
+      "status": "mitigated",
+      "evidence": [
+        "app/page.tsx",
+        "README.md",
+        "SECURITY.md"
+      ],
+      "recommendation": "Require a threat model and consent design before adding persistence.",
+      "origin": "review",
+      "raisedAt": "2026-07-31T20:12:00.000Z",
+      "updatedAt": "2026-07-31T20:42:00.000Z",
+      "statusNote": "No request is sent and no value is persisted in MVP."
+    },
+    {
+      "id": "security-secrets-no-runtime-credentials",
+      "area": "secrets",
+      "title": "No application credentials required",
+      "detail": "The MVP has no external API, database, authenticated route, or runtime secret.",
+      "severity": "info",
+      "exploitability": "low",
+      "confidence": "high",
+      "status": "closed",
+      "evidence": [
+        ".openai/hosting.json",
+        "package.json"
+      ],
+      "recommendation": "Re-open the review when a live data provider is introduced.",
+      "origin": "review",
+      "raisedAt": "2026-07-31T20:15:00.000Z",
+      "updatedAt": "2026-07-31T20:15:00.000Z",
+      "statusNote": "Reviewed for the 0.4 demonstration release."
+    },
+    {
+      "id": "security-dependencies-production-surface",
+      "area": "dependencies",
+      "title": "Production dependency surface is small and pinned",
+      "detail": "The interactive page uses React and vinext runtime support without client analytics or third-party embeds.",
+      "severity": "low",
+      "exploitability": "low",
+      "confidence": "medium",
+      "status": "closed",
+      "evidence": [
+        "package-lock.json",
+        "package.json"
+      ],
+      "recommendation": "Enable dependency updates and review the first automated report after publication.",
+      "origin": "gap-analysis",
+      "raisedAt": "2026-07-31T20:18:00.000Z",
+      "updatedAt": "2026-07-31T22:18:00.000Z",
+      "statusNote": "Direct packages were upgraded and reviewed transitive overrides reduce npm audit to zero known vulnerabilities."
+    }
+  ],
+  "runs": [
+    {
+      "area": "permissions",
+      "ranAt": "2026-07-31T20:42:00.000Z",
+      "findingCount": 1
+    },
+    {
+      "area": "secrets",
+      "ranAt": "2026-07-31T20:15:00.000Z",
+      "findingCount": 1
+    },
+    {
+      "area": "dependencies",
+      "ranAt": "2026-07-31T22:18:00.000Z",
+      "findingCount": 1
+    }
+  ],
+  "updatedAt": "2026-07-31T22:18:00.000Z"
+}

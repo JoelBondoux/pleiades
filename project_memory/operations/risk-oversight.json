@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "findings": [
+    {
+      "id": "risk-ethics-location-consent",
+      "domain": "ethics",
+      "title": "Approximate location needs explicit consent",
+      "detail": "A future clear-sky feature could normalize collecting location without explaining necessity, precision, retention, or alternatives.",
+      "likelihood": "medium",
+      "impact": "high",
+      "confidence": "high",
+      "status": "mitigated",
+      "evidence": [
+        "README.md",
+        "project_memory/domain/product-capabilities.md",
+        "SECURITY.md"
+      ],
+      "recommendation": "Keep live forecasts outside MVP and require a consent and retention design before beta implementation.",
+      "raisedAt": "2026-07-31T19:40:00.000Z",
+      "updatedAt": "2026-07-31T20:35:00.000Z",
+      "statusNote": "MVP contains no location capture; beta roadmap is explicitly gated."
+    },
+    {
+      "id": "risk-legal-reference-attribution",
+      "domain": "legal",
+      "title": "Astronomical reference sources need attribution before expansion",
+      "detail": "Curated stellar values are small factual references, but a richer catalogue or imagery layer would need named sources and compatible usage terms.",
+      "likelihood": "medium",
+      "impact": "medium",
+      "confidence": "medium",
+      "status": "open",
+      "evidence": [
+        "app/page.tsx"
+      ],
+      "recommendation": "Add a sources note before expanding the catalogue or adding third-party imagery.",
+      "raisedAt": "2026-07-31T20:05:00.000Z",
+      "updatedAt": "2026-07-31T20:05:00.000Z",
+      "statusNote": "Non-blocking for the small demonstration release."
+    },
+    {
+      "id": "risk-commercial-demo-scope",
+      "domain": "commercial",
+      "title": "Demo scope could be mistaken for AtlasMind product scope",
+      "detail": "A polished sample can imply that every local setup step or project-specific asset ships automatically with AtlasMind.",
+      "likelihood": "medium",
+      "impact": "medium",
+      "confidence": "high",
+      "status": "accepted",
+      "evidence": [
+        "README.md",
+        "DEMO_SCRIPT.md",
+        "project_memory/ideas/atlas-ideation-board.md"
+      ],
+      "recommendation": "Narrate the one-time agent, skill, and personality setup explicitly in recordings.",
+      "raisedAt": "2026-07-31T20:10:00.000Z",
+      "updatedAt": "2026-07-31T20:50:00.000Z",
+      "statusNote": "Accepted with an explicit setup runbook and honest narration."
+    }
+  ],
+  "runs": [
+    {
+      "domain": "ethics",
+      "ranAt": "2026-07-31T20:35:00.000Z",
+      "findingCount": 1
+    },
+    {
+      "domain": "legal",
+      "ranAt": "2026-07-31T20:05:00.000Z",
+      "findingCount": 1
+    },
+    {
+      "domain": "commercial",
+      "ranAt": "2026-07-31T20:50:00.000Z",
+      "findingCount": 1
+    }
+  ],
+  "updatedAt": "2026-07-31T20:50:00.000Z"
+}

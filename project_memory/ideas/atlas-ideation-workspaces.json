@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "activeWorkspaceId": "default",
+  "workspaces": [
+    {
+      "id": "default",
+      "title": "Primary ideation",
+      "boardFile": "atlas-ideation-board.json",
+      "summaryFile": "atlas-ideation-board.md",
+      "createdAt": "2026-07-31T19:00:00.000Z",
+      "updatedAt": "2026-07-31T21:00:00.000Z"
+    }
+  ]
+}

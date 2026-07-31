@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-31T21:00:00.000Z",
+  "intake": {
+    "clientName": "AtlasMind demonstration",
+    "projectName": "Pleiades",
+    "summary": "A calm stargazing companion that acts as build proof for a project managed end to end in AtlasMind.",
+    "goals": [
+      "Create a memorable web surface that can be planned and built visibly in AtlasMind",
+      "Help a curious observer understand the Pleiades with minimal equipment",
+      "Keep illustrative and live data unmistakably separate"
+    ],
+    "audiences": [
+      "Developer advocates evaluating AtlasMind",
+      "Product-minded software teams",
+      "Casual night-sky observers"
+    ],
+    "requiredFeatures": [
+      "Interactive seven-star cluster",
+      "Observing-mode guidance",
+      "Illustrative forecast card",
+      "Responsive editorial layout",
+      "Reduced-motion support",
+      "Local-only journal interaction"
+    ],
+    "contentSources": [
+      "Committed project memory",
+      "Curated astronomical reference notes",
+      "Illustrative demo conditions"
+    ],
+    "brandNotes": "Quiet confidence, field-guide tactility, near-black skies, acid-lime signals, periwinkle twilight, and editorial serif headlines.",
+    "constraints": [
+      "No live-data claim in MVP",
+      "No personal-data persistence",
+      "Single-page scope",
+      "Must remain legible in a VS Code side-by-side preview"
+    ],
+    "successMetrics": [
+      "A viewer can identify the product promise in under 10 seconds",
+      "All seven stars are keyboard operable",
+      "Production build and rendered-HTML checks pass",
+      "Every major AtlasMind panel has meaningful project state"
+    ],
+    "targetLaunch": "2026-08-14",
+    "budget": "Demonstration-scale; no paid runtime dependency required",
+    "stakeholders": [
+      "Project owner",
+      "AtlasMind product audience",
+      "Open-source evaluators"
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Pleiades observing companion",
+      "slug": "/",
+      "purpose": "Orient, delight, and turn a vague intention to look up into a simple observing ritual.",
+      "template": "Editorial single-page field guide",
+      "sections": [
+        "Constellation hero",
+        "Tonight at a glance",
+        "Clear-window forecast",
+        "Observing modes",
+        "Twenty-minute ritual",
+        "Field journal invitation"
+      ],
+      "wireframeNotes": "Lead with a split hero: high-contrast promise on the left and a tactile cluster map on the right. Alternate pale editorial and dark night-sky sections.",
+      "designNotes": "Use asymmetry, fine rules, monospaced labels, serif display type, and restrained orbit geometry. Avoid generic dashboard cards.",
+      "wireframeStatus": "approved",
+      "designStatus": "approved",
+      "contentStatus": "review",
+      "seoStatus": "draft"
+    }
+  ],
+  "designSystem": {
+    "brandDirection": "Editorial astronomical field guide",
+    "tone": "Calm, precise, tactile, quietly optimistic",
+    "primaryColor": "#10140f",
+    "secondaryColor": "#8da3ff",
+    "accentColor": "#c9f272",
+    "headingFont": "Georgia",
+    "bodyFont": "Arial",
+    "spacingScale": "8px base with generous section rhythm",
+    "cornerStyle": "Mostly square; pills only for actions and modes",
+    "accessibilityTarget": "WCAG 2.2 AA",
+    "componentNotes": [
+      "Visible focus ring on every interactive element",
+      "Reduced-motion media query disables star animation",
+      "Status cannot rely on colour alone",
+      "Interactive star labels expose pressed state"
+    ]
+  },
+  "platforms": [
+    {
+      "id": "custom",
+      "label": "OpenAI Sites / Cloudflare worker",
+      "status": "configured",
+      "primary": true,
+      "projectReference": "pleiades",
+      "environmentReference": ".openai/hosting.json",
+      "notes": "vinext build packaged and published through Sites"
+    },
+    {
+      "id": "github-pages",
+      "label": "GitHub repository",
+      "status": "configured",
+      "primary": false,
+      "projectReference": "JoelBondoux/pleiades",
+      "notes": "Source and project memory; not the production host"
+    }
+  ],
+  "hostingEnvironments": [
+    {
+      "id": "develop",
+      "label": "Local development",
+      "kind": "local",
+      "visibility": "local-only",
+      "branch": "develop",
+      "promotionProtected": false,
+      "status": "configured"
+    },
+    {
+      "id": "staging",
+      "label": "Private preview",
+      "kind": "hosted",
+      "visibility": "password-protected",
+      "branch": "preview",
+      "promotionProtected": false,
+      "status": "planned"
+    },
+    {
+      "id": "production",
+      "label": "Public website",
+      "kind": "hosted",
+      "visibility": "public",
+      "branch": "main",
+      "promotionProtected": true,
+      "status": "planned"
+    }
+  ],
+  "automations": [
+    {
+      "id": "automation-ci",
+      "name": "Project checks",
+      "event": "Push or pull request to main/develop",
+      "outcome": "Lint, build, and rendered HTML must pass",
+      "status": "configured",
+      "dataNotes": "GitHub Actions; no credentials stored in project memory"
+    },
+    {
+      "id": "automation-clear-window",
+      "name": "Clear-window journal note",
+      "event": "A consented location has a high-confidence clear window",
+      "outcome": "Offer an optional field note notification",
+      "status": "idea",
+      "dataNotes": "Blocked on consent, retention, source, and notification-channel decisions"
+    }
+  ]
+}

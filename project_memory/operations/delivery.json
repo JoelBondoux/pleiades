@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "stage-local",
+      "name": "Local",
+      "kind": "local",
+      "rank": 0,
+      "description": "VS Code and the local vinext server. All interaction state is disposable.",
+      "config": {},
+      "hosting": {
+        "provider": "localhost"
+      },
+      "data": {
+        "kind": "none",
+        "label": "No application database"
+      },
+      "backupPolicy": {
+        "required": false
+      },
+      "promotionPolicy": {
+        "requiresApproval": false,
+        "requireVersionBump": false,
+        "requireChangelog": false,
+        "requiredChecks": [],
+        "viaPullRequest": false,
+        "requiredStatusChecks": [],
+        "requireDistinctApprover": false
+      },
+      "rollbackPolicy": {},
+      "isProtected": false
+    },
+    {
+      "id": "stage-staging",
+      "name": "Private preview",
+      "kind": "staging",
+      "rank": 1,
+      "description": "A hosted reviewer-only preview used for mobile, contrast, and recording rehearsal.",
+      "branchRef": "preview",
+      "config": {},
+      "hosting": {
+        "provider": "OpenAI Sites",
+        "visibility": "private"
+      },
+      "data": {
+        "kind": "none",
+        "label": "No application database"
+      },
+      "backupPolicy": {
+        "required": false
+      },
+      "promotionPolicy": {
+        "requiresApproval": false,
+        "requireVersionBump": true,
+        "requireChangelog": true,
+        "requiredChecks": [
+          "Working tree clean",
+          "Compile/build passes",
+          "Lint passes",
+          "Rendered HTML tests pass"
+        ],
+        "viaPullRequest": false,
+        "requiredStatusChecks": [
+          "Project checks"
+        ],
+        "requireDistinctApprover": false
+      },
+      "rollbackPolicy": {
+        "runbookRef": "project_memory/operations/delivery.md"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "stage-production",
+      "name": "Public demonstration",
+      "kind": "production",
+      "rank": 2,
+      "description": "The public Pleiades website and tagged GitHub source used in AtlasMind demonstrations.",
+      "branchRef": "main",
+      "config": {},
+      "hosting": {
+        "provider": "OpenAI Sites"
+      },
+      "data": {
+        "kind": "none",
+        "label": "No application database"
+      },
+      "backupPolicy": {
+        "required": false,
+        "runbookRef": "project_memory/operations/delivery.md"
+      },
+      "promotionPolicy": {
+        "requiresApproval": true,
+        "requireVersionBump": true,
+        "requireChangelog": true,
+        "requiredChecks": [
+          "Working tree clean",
+          "Compile/build passes",
+          "Lint passes",
+          "Rendered HTML tests pass",
+          "Mobile and accessibility evidence captured",
+          "Illustrative data label verified"
+        ],
+        "viaPullRequest": true,
+        "requiredStatusChecks": [
+          "Project checks"
+        ],
+        "requireDistinctApprover": false
+      },
+      "rollbackPolicy": {
+        "runbookRef": "project_memory/operations/delivery.md"
+      },
+      "isProtected": true
+    }
+  ],
+  "paths": [
+    {
+      "id": "promote-local-staging",
+      "fromStageId": "stage-local",
+      "toStageId": "stage-staging"
+    },
+    {
+      "id": "promote-staging-production",
+      "fromStageId": "stage-staging",
+      "toStageId": "stage-production",
+      "routineId": "publishing-routine"
+    }
+  ],
+  "updatedAt": "2026-07-31T21:00:00.000Z"
+}

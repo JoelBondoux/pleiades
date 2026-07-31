@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "filing": [
+    {
+      "id": "filing-project-memory",
+      "label": "Project memory",
+      "path": "project_memory",
+      "description": "AtlasMind single-source-of-truth documents.",
+      "pattern": "**/*.md"
+    }
+  ],
+  "autoUpdate": [
+    {
+      "id": "doc-readme",
+      "path": "README.md",
+      "label": "README",
+      "sourceHint": "Keep product capability, trust boundary, setup, and status current.",
+      "cadence": "on-change"
+    },
+    {
+      "id": "doc-demo-script",
+      "path": "DEMO_SCRIPT.md",
+      "label": "Demo runbook",
+      "sourceHint": "Keep panel names, setup requirements, and recording beats current.",
+      "cadence": "on-change"
+    },
+    {
+      "id": "doc-changelog",
+      "path": "CHANGELOG.md",
+      "label": "CHANGELOG",
+      "sourceHint": "Record public product and AtlasMind-state changes.",
+      "cadence": "on-release"
+    },
+    {
+      "id": "doc-security",
+      "path": "SECURITY.md",
+      "label": "SECURITY",
+      "sourceHint": "Update whenever data collection or runtime boundaries change.",
+      "cadence": "on-change"
+    }
+  ],
+  "updatedAt": "2026-07-31T21:00:00.000Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "plan-pleiades-web-surface-001",
+  "goal": "Build a compact, screenshot-worthy website that proves AtlasMind can carry a project from concept into working software.",
+  "startedAt": "2026-07-31T19:10:00.000Z",
+  "generatedAt": "2026-07-31T20:30:00.000Z",
+  "synthesis": "# Pleiades web surface\n\n## Completed\n- Replaced the starter with an interactive seven-star observing companion.\n- Added naked-eye, binocular, and telescope guidance.\n- Added a visible illustrative-data disclosure and a local-only journal interaction.\n- Added responsive and reduced-motion behaviour.\n\n## Verification\nProduction build and rendered-HTML assertions are part of the release workflow. Mobile and accessibility evidence remain the final MVP gate.",
+  "totalCostUsd": 0,
+  "totalDurationMs": 4800000,
+  "subTaskResults": [
+    {
+      "subTaskId": "website",
+      "title": "Implement the Pleiades observing companion",
+      "status": "completed",
+      "costUsd": 0,
+      "durationMs": 4800000
+    }
+  ],
+  "changedFiles": [
+    "app/page.tsx",
+    "app/globals.css",
+    "app/layout.tsx",
+    "tests/rendered-html.test.mjs"
+  ],
+  "fileAttribution": {
+    "app/page.tsx": "website",
+    "app/globals.css": "website",
+    "app/layout.tsx": "website",
+    "tests/rendered-html.test.mjs": "website"
+  },
+  "subTaskArtifacts": [
+    {
+      "subTaskId": "website",
+      "title": "Implement the Pleiades observing companion",
+      "role": "frontend-engineer",
+      "dependsOn": [],
+      "status": "completed",
+      "output": "Implemented the interactive single-page observing companion and production regression assertions. The interface labels its forecast conditions as illustrative and does not transmit the journal email.",
+      "outputPreview": "Interactive constellation, observing modes, ritual, illustrative forecast disclosure, responsive layout, and rendered-HTML assertions implemented.",
+      "costUsd": 0,
+      "durationMs": 4800000,
+      "toolCallCount": 0,
+      "toolCalls": [],
+      "tddStatus": "followed",
+      "tddSummary": "Rendered-HTML regression assertions cover the production worker surface.",
+      "checkpointedTools": [],
+      "changedFiles": [
+        "app/page.tsx",
+        "app/globals.css",
+        "app/layout.tsx",
+        "tests/rendered-html.test.mjs"
+      ]
+    }
+  ]
+}

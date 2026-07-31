@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-31T21:00:00.000Z",
+  "project": {
+    "name": "Pleiades",
+    "summary": "A compact observing companion and end-to-end AtlasMind demonstration project."
+  },
+  "selfContactId": "contact-joelbondoux",
+  "contacts": [
+    {
+      "id": "contact-joelbondoux",
+      "name": "@JoelBondoux",
+      "kind": "person",
+      "title": "Project owner",
+      "timezone": "Europe/London",
+      "ref": {
+        "source": "local",
+        "displayLabel": "@JoelBondoux"
+      },
+      "links": [
+        {
+          "id": "link-github-joelbondoux",
+          "kind": "github",
+          "label": "GitHub",
+          "handle": "@JoelBondoux",
+          "deepLink": "https://github.com/JoelBondoux",
+          "preferred": true
+        }
+      ],
+      "piiStored": false
+    },
+    {
+      "id": "contact-atlas-crew",
+      "name": "Atlas delivery crew",
+      "kind": "group",
+      "title": "AI project roles",
+      "ref": {
+        "source": "local",
+        "displayLabel": "Atlas delivery crew"
+      },
+      "links": [],
+      "piiStored": false,
+      "notes": "Constellation Curator, Sky Data Skeptic, and Demo Director blueprints."
+    },
+    {
+      "id": "contact-demo-audience",
+      "name": "AtlasMind evaluators",
+      "kind": "group",
+      "title": "Developer advocate audience",
+      "ref": {
+        "source": "local",
+        "displayLabel": "AtlasMind evaluators"
+      },
+      "links": [],
+      "piiStored": false
+    }
+  ],
+  "stakeholders": [
+    {
+      "id": "stakeholder-demo-audience",
+      "contactId": "contact-demo-audience",
+      "category": "user-representative",
+      "influence": "high",
+      "interest": "high",
+      "interestSummary": "Needs a clear, credible project-management story within a short VS Code recording."
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "team-owner",
+      "contactId": "contact-joelbondoux",
+      "discipline": "code-owner",
+      "roleId": "owner",
+      "allocation": "Decision owner"
+    },
+    {
+      "id": "team-atlas",
+      "contactId": "contact-atlas-crew",
+      "discipline": "product-and-delivery",
+      "roleId": "contributor",
+      "allocation": "On demand"
+    }
+  ],
+  "responsibilities": [
+    {
+      "id": "responsibility-release",
+      "area": "Release sign-off",
+      "description": "Owns public claims, version, and final promotion.",
+      "ownerContactId": "contact-joelbondoux"
+    },
+    {
+      "id": "responsibility-project-memory",
+      "area": "Project memory integrity",
+      "description": "Keep AtlasMind state aligned with product reality.",
+      "ownerContactId": "contact-atlas-crew",
+      "paths": [
+        "project_memory/**"
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "assignment-site",
+      "title": "Complete interactive observing companion",
+      "kind": "task",
+      "assigneeContactId": "contact-atlas-crew",
+      "status": "done",
+      "priority": "high",
+      "due": "2026-07-31",
+      "source": "manual",
+      "createdAt": "2026-07-31T18:30:00.000Z",
+      "updatedAt": "2026-07-31T20:30:00.000Z",
+      "notes": "Hero, field notes, modes, ritual, and local journal interaction implemented."
+    },
+    {
+      "id": "assignment-memory",
+      "title": "Populate AtlasMind project state",
+      "kind": "task",
+      "assigneeContactId": "contact-atlas-crew",
+      "status": "in-progress",
+      "priority": "high",
+      "due": "2026-08-01",
+      "source": "manual",
+      "createdAt": "2026-07-31T18:30:00.000Z",
+      "updatedAt": "2026-07-31T21:00:00.000Z"
+    },
+    {
+      "id": "assignment-accessibility",
+      "title": "Capture mobile and accessibility evidence",
+      "kind": "review",
+      "assigneeContactId": "contact-joelbondoux",
+      "status": "todo",
+      "priority": "high",
+      "due": "2026-08-03",
+      "source": "manual",
+      "createdAt": "2026-07-31T20:00:00.000Z",
+      "updatedAt": "2026-07-31T20:00:00.000Z"
+    },
+    {
+      "id": "assignment-live-data",
+      "title": "Define consent boundary for live clear-sky data",
+      "kind": "decision",
+      "assigneeContactId": "contact-joelbondoux",
+      "status": "blocked",
+      "priority": "medium",
+      "due": "2026-08-12",
+      "source": "manual",
+      "createdAt": "2026-07-31T20:10:00.000Z",
+      "updatedAt": "2026-07-31T20:10:00.000Z",
+      "notes": "Blocked pending source, necessity, precision, retention, and failure-state decisions."
+    }
+  ],
+  "followUps": [
+    {
+      "id": "followup-narration",
+      "title": "Confirm the narration beats for the panel tour",
+      "ownerContactId": "contact-joelbondoux",
+      "dueDate": "2026-07-30",
+      "cadence": "once",
+      "status": "open",
+      "linked": {
+        "kind": "assignment",
+        "id": "assignment-memory"
+      },
+      "createdAt": "2026-07-29T18:00:00.000Z",
+      "updatedAt": "2026-07-29T18:00:00.000Z",
+      "notes": "Intentionally visible as one overdue director nudge for the demo."
+    },
+    {
+      "id": "followup-beta-gate",
+      "title": "Review MVP evidence before public promotion",
+      "ownerContactId": "contact-joelbondoux",
+      "dueDate": "2026-08-03",
+      "cadence": "once",
+      "status": "open",
+      "linked": {
+        "kind": "assignment",
+        "id": "assignment-accessibility"
+      },
+      "createdAt": "2026-07-31T20:00:00.000Z",
+      "updatedAt": "2026-07-31T20:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "teamMode": "team",
+    "nudgeOnActivation": true,
+    "remindersEnabled": true,
+    "outboundEnabled": false
+  }
+}

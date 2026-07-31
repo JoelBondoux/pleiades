@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "profile": "solo",
+  "status": "active",
+  "branches": {
+    "integration": "develop",
+    "release": "main",
+    "protected": [
+      "main",
+      "production",
+      "release"
+    ]
+  },
+  "naming": {
+    "convention": "type-issue-slug",
+    "maxLength": 60,
+    "types": [
+      "feat",
+      "fix",
+      "chore",
+      "docs",
+      "test"
+    ]
+  },
+  "labels": {
+    "type": [
+      "bug",
+      "enhancement",
+      "documentation",
+      "security",
+      "workflow"
+    ],
+    "priority": [
+      "priority:high",
+      "priority:medium",
+      "priority:low"
+    ],
+    "status": [
+      "blocked",
+      "ready-for-review"
+    ],
+    "area": [
+      "website",
+      "atlasmind-demo",
+      "accessibility",
+      "trust"
+    ]
+  },
+  "testing": {
+    "inherit": true
+  },
+  "stages": [
+    {
+      "id": "planning",
+      "name": "Planning & issue intake",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "demo-director",
+      "requiredChecks": [
+        "Acceptance criteria written",
+        "Project-memory impact considered"
+      ],
+      "requiredStatusChecks": [],
+      "blockers": [],
+      "managed": true
+    },
+    {
+      "id": "branching",
+      "name": "Branch creation & naming",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "github-operator",
+      "requiredChecks": [],
+      "requiredStatusChecks": [],
+      "blockers": [],
+      "managed": true
+    },
+    {
+      "id": "development",
+      "name": "Local development & orchestration",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "constellation-curator",
+      "requiredChecks": [
+        "Illustrative data remains labelled"
+      ],
+      "requiredStatusChecks": [],
+      "blockers": [],
+      "managed": true
+    },
+    {
+      "id": "pull-request",
+      "name": "Pull requests & reviews",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "github-operator",
+      "requiredChecks": [
+        "Self-reviewed the diff",
+        "Linked to an issue",
+        "Trust boundary reviewed when data behaviour changes"
+      ],
+      "requiredStatusChecks": [
+        "Project checks"
+      ],
+      "blockers": [],
+      "managed": true
+    },
+    {
+      "id": "ci",
+      "name": "CI/CD & failure analysis",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "test-developer",
+      "requiredChecks": [],
+      "requiredStatusChecks": [
+        "Project checks"
+      ],
+      "blockers": [],
+      "managed": true
+    },
+    {
+      "id": "release",
+      "name": "Release automation",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "release-manager",
+      "requiredChecks": [
+        "Changelog entry written",
+        "Version bumped",
+        "Accessibility evidence captured",
+        "Public claims match implemented behaviour"
+      ],
+      "requiredStatusChecks": [
+        "Project checks"
+      ],
+      "blockers": [
+        "No public promotion with an unresolved high-severity trust or security finding"
+      ],
+      "managed": true
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance & tech debt",
+      "enabled": true,
+      "automationLevel": "observe",
+      "ownerAgentId": "dependency-manager",
+      "requiredChecks": [],
+      "requiredStatusChecks": [],
+      "blockers": [],
+      "managed": true
+    },
+    {
+      "id": "automation",
+      "name": "Automation policy",
+      "enabled": false,
+      "automationLevel": "observe",
+      "requiredChecks": [
+        "Credential and consent boundaries documented"
+      ],
+      "requiredStatusChecks": [],
+      "blockers": [],
+      "managed": true
+    }
+  ],
+  "updatedAt": "2026-07-31T21:00:00.000Z"
+}

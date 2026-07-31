@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-31T21:00:00.000Z",
+  "methodologies": [
+    { "id": "tdd", "enabled": false },
+    { "id": "bdd", "enabled": false },
+    { "id": "atdd", "enabled": false },
+    { "id": "sdd", "enabled": false },
+    { "id": "v-model", "enabled": false },
+    { "id": "unit", "enabled": true, "assignedAgentId": "test-developer" },
+    { "id": "integration", "enabled": true, "assignedAgentId": "test-developer" },
+    { "id": "mutation", "enabled": false },
+    { "id": "property", "enabled": false },
+    { "id": "continuous", "enabled": true, "assignedAgentId": "ci-analyst" },
+    { "id": "white-box", "enabled": false },
+    { "id": "e2e", "enabled": false },
+    { "id": "snapshot", "enabled": false },
+    { "id": "contract", "enabled": false },
+    { "id": "mbt", "enabled": false },
+    { "id": "test-design", "enabled": true, "assignedAgentId": "test-developer" },
+    { "id": "black-box", "enabled": false },
+    { "id": "gray-box", "enabled": false },
+    { "id": "performance", "enabled": false },
+    { "id": "security-testing", "enabled": true, "assignedAgentId": "security-reviewer" },
+    { "id": "visual", "enabled": false },
+    { "id": "exploratory", "enabled": true, "assignedAgentId": "test-developer" },
+    { "id": "agile-testing", "enabled": false }
+  ]
+}

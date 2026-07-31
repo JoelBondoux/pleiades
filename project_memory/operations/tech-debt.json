@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "debt-code-star-catalogue",
+      "domain": "code",
+      "title": "Curated star catalogue is embedded in the page component",
+      "evidencePath": "app/page.tsx",
+      "evidenceLine": 15,
+      "detectedAt": "2026-07-31T20:20:00.000Z",
+      "severity": "low",
+      "rule": "Extract growing domain data before it obscures interaction code",
+      "status": "accepted",
+      "transitions": [
+        {
+          "at": "2026-07-31T20:25:00.000Z",
+          "from": "open",
+          "to": "accepted",
+          "note": "Seven records remain legible; extract only if the catalogue expands."
+        }
+      ]
+    },
+    {
+      "id": "debt-test-visual-baseline",
+      "domain": "test",
+      "title": "Visual regression baseline is not yet captured",
+      "evidencePath": "project_memory/roadmap/improvement-plan.md",
+      "detectedAt": "2026-07-31T20:28:00.000Z",
+      "severity": "medium",
+      "rule": "Critical editorial layouts need repeatable desktop and mobile evidence",
+      "status": "scheduled",
+      "transitions": [
+        {
+          "at": "2026-07-31T20:30:00.000Z",
+          "from": "open",
+          "to": "scheduled",
+          "note": "Scheduled at the public-beta gate after MVP screenshot direction is approved."
+        }
+      ]
+    },
+    {
+      "id": "debt-documentation-demo-boundary",
+      "domain": "documentation",
+      "title": "AtlasMind-local setup was initially implicit",
+      "evidencePath": "DEMO_SCRIPT.md",
+      "detectedAt": "2026-07-31T20:10:00.000Z",
+      "severity": "medium",
+      "rule": "A reproducible demo must state which project state is stored outside Git",
+      "status": "resolved",
+      "transitions": [
+        {
+          "at": "2026-07-31T20:50:00.000Z",
+          "from": "open",
+          "to": "resolved",
+          "note": "Runbook now identifies personality, custom-agent, and skill import steps."
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-07-31T20:50:00.000Z",
+  "lastScanAt": "2026-07-31T20:50:00.000Z"
+}
