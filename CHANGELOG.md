@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to Pleiades are recorded here.
+
+## [0.4.0] - 2026-07-31
+
+### Added
+
+- Interactive seven-star field guide and observing-mode controls
+- Responsive, reduced-motion-aware website surface
+- AtlasMind project memory for roadmap, ideation, Website Studio, risk,
+  security, debt, testing, delivery, and project direction
+- Project personality profile, custom-agent blueprints, and import-ready skills
+- Rendered-HTML regression test and GitHub Actions workflow
+- Recording runbook for an AtlasMind panel tour
+
+### Clarified
+
+- All forecast values are illustrative demo data
+- The field-journal interaction does not persist personal data
