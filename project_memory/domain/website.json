@@ -94,11 +94,12 @@
     {
       "id": "custom",
       "label": "OpenAI Sites / Cloudflare worker",
-      "status": "configured",
+      "status": "live",
       "primary": true,
+      "siteUrl": "https://pleiades-atlasmind.joel527636.chatgpt.site",
       "projectReference": "pleiades",
       "environmentReference": ".openai/hosting.json",
-      "notes": "vinext build packaged and published through Sites"
+      "notes": "Owner-only Sites deployment is live as the private review surface; public promotion remains gated."
     },
     {
       "id": "github-pages",
@@ -126,7 +127,7 @@
       "visibility": "password-protected",
       "branch": "preview",
       "promotionProtected": false,
-      "status": "planned"
+      "status": "live"
     },
     {
       "id": "production",

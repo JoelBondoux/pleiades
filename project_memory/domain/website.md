@@ -33,6 +33,9 @@ Status: wireframe approved; design approved; content in review; SEO draft.
 
 ## Delivery boundary
 
-The site is built with vinext and delivered through OpenAI Sites. Forecast
-values are illustrative until a separately reviewed live-data capability
-passes consent, sourcing, stale-state, and testing gates.
+The site is built with vinext and delivered through OpenAI Sites. An owner-only
+review deployment is live at
+`https://pleiades-atlasmind.joel527636.chatgpt.site`; public promotion remains a
+separate protected gate. Forecast values are illustrative until a separately
+reviewed live-data capability passes consent, sourcing, stale-state, and
+testing gates.
