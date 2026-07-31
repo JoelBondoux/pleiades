@@ -2,6 +2,14 @@
 
 All notable changes to Pleiades are recorded here.
 
+## [0.4.1] - 2026-07-31
+
+### Security
+
+- Upgraded direct framework and worker-tooling packages
+- Regenerated the dependency lockfile from an empty graph
+- Pinned reviewed transitive fixes with zero known `npm audit` findings
+
 ## [0.4.0] - 2026-07-31
 
 ### Added
