@@ -7,6 +7,12 @@
       "path": "project_memory",
       "description": "AtlasMind single-source-of-truth documents.",
       "pattern": "**/*.md"
+    },
+    {
+      "id": "filing-docs",
+      "label": "Docs",
+      "path": "docs",
+      "description": "Technical documentation"
     }
   ],
   "autoUpdate": [
@@ -39,5 +45,5 @@
       "cadence": "on-change"
     }
   ],
-  "updatedAt": "2026-07-31T21:00:00.000Z"
+  "updatedAt": "2026-08-01T00:37:52.587Z"
 }

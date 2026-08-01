@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "enabled": true,
+  "rules": [],
+  "compliancePacks": [
+    "gdpr-pii",
+    "pci-dss"
+  ],
+  "trustedModelIds": [],
+  "updatedAt": "2026-08-01T00:35:02.739Z"
+}
