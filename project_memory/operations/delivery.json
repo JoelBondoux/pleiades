@@ -39,8 +39,7 @@
       "branchRef": "preview",
       "config": {},
       "hosting": {
-        "provider": "OpenAI Sites",
-        "visibility": "private"
+        "provider": "OpenAI Sites"
       },
       "data": {
         "kind": "none",
@@ -117,7 +116,12 @@
     {
       "id": "promote-local-staging",
       "fromStageId": "stage-local",
-      "toStageId": "stage-staging"
+      "toStageId": "stage-staging",
+      "lastPromotion": {
+        "ranAt": "2026-08-01T00:44:01.647Z",
+        "succeeded": true,
+        "version": "0.4.1"
+      }
     },
     {
       "id": "promote-staging-production",
@@ -126,5 +130,5 @@
       "routineId": "publishing-routine"
     }
   ],
-  "updatedAt": "2026-07-31T21:00:00.000Z"
+  "updatedAt": "2026-08-01T00:45:29.690Z"
 }

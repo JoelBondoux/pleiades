@@ -1,0 +1,14 @@
+[
+  {
+    "id": "promo-1785545041649",
+    "kind": "promotion",
+    "pathId": "promote-local-staging",
+    "fromName": "Local",
+    "toName": "Private preview",
+    "version": "0.4.1",
+    "succeeded": true,
+    "ranAt": "2026-08-01T00:44:01.647Z",
+    "durationMs": 1,
+    "actor": "Joel Bondoux <email@joelbondoux.net>"
+  }
+]
